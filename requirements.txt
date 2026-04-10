@@ -1,0 +1,42 @@
+# Core LLM + RAG
+openai
+mistralai
+langchain
+langchain-community
+langchain-core
+
+# Vector DB
+chromadb
+
+# Embeddings + Tokenization
+tiktoken
+sentence-transformers
+
+# Document loaders
+pypdf
+unstructured
+python-docx
+
+# API (optional backend)
+fastapi
+uvicorn
+
+# UI (optional frontend)
+streamlit
+
+# Utilities
+python-dotenv
+numpy
+pandas
+
+# HTTP requests
+requests
+
+# Logging / debugging
+loguru
+
+# Optional: better performance
+faiss-cpu
+
+# Optional: text splitting
+nltk
